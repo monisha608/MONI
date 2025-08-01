@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Mini Landing Page</title>
+  <style>
+    body { margin:0; font-family:sans-serif; line-height:1.6; }
+    header, footer { background:#333; color:#fff; padding:1em; text-align:center; }
+    nav ul { list-style:none; padding:0; display:flex; justify-content:center; gap:1em; }
+    nav a { color:white; text-decoration:none; position:relative; }
+    .dropdown-content { display:none; position:absolute; background:#555; top:100%; left:0; min-width:100px; }
+    .dropdown:hover .dropdown-content { display:block; }
+    .dropdown-content a { display:block; padding:0.5em; color:white; }
+    .hero { background:#3498db; color:#fff; text-align:center; padding:3em 1em; }
+    .cta { background:#f1c40f; color:#333; padding:0.6em 1em; border:none; text-decoration:none; border-radius:5px; }
+    .features { padding:2em 1em; text-align:center; background:#eee; }
+    .features div { margin:1em 0; }
+    footer a { color:#f1c40f; text-decoration:none; margin: 0 0.5em; }
+    @media(max-width:600px){ nav ul{flex-direction:column; align-items:center;} }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>MySite</h1>
+    <nav>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li class="dropdown">
+          <a href="#">Features ▾</a>
+          <div class="dropdown-content">
+            <a href="#">Feature 1</a>
+            <a href="#">Feature 2</a>
+          </div>
+        </li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h2>Welcome!</h2>
+    <p>Simple and responsive landing page</p>
+    <a href="#" class="cta">Get Started</a>
+  </section>
+
+  <section class="features">
+    <h2>Features</h2>
+    <div><strong>Fast</strong> - Quick loading pages</div>
+    <div><strong>Secure</strong> - Safe & protected</div>
+    <div><strong>Support</strong> - 24/7 Help</div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 MySite</p>
+    <p><a href="#">Privacy</a> | <a href="#">Terms</a></p>
+  </footer>
+
+</body>
+</html>
